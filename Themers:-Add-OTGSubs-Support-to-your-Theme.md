@@ -90,21 +90,50 @@ Add the following content into this json file:
 
 ```json
 {
-	"name" : "xyz",
-	"author" : "xyz",
-	"templateFile" : "template_type1a.xml",
-	"themes" : {
-		"primaryColor" : "#ff2196f3",
-		"primaryColorDark" : "#ff1976d2"
-	}
+	"themeName" : "xyz",
+	"themeAuthor" : "xyz",
+	"themeTemplates" : [
+		{
+			"id" : "accentColorTemplate",
+			"title" : "Accent Colors",
+			"description" : "Choose your favorite Accent Colors",
+			"templateFile" : "template_type1a.xml",
+			"templateType" : "type1a",
+			"themes" : {
+				"primaryColor" : "#ff2196f3",
+				"primaryColorDark" : "#ff1976d2"
+			}
+		},
+	 	{
+	 		"id" : "backgroundColorTemplate",
+			"title" : "Background Colors",
+			"description" : "Choose your favorite Background Colors",
+			"templateFile" : "template_type1b.xml",
+			"templateType" : "type1b",
+			"themes" : {
+				"backgroundColor" : "#ff2196f3",
+				"backgroundColorDark" : "#ff1976d2",
+				"buttonColor" : "#ff219601"
+			}
+		}
+	]
 }
 ```
 
 Field Explanations:
 
-- `name` : The Theme Name
-- `author` : The Theme Author
+- `themeName` : The Theme Name
+- `themeAuthor` : The Theme Author
 - `templateFile` : The Name of your XML Template file (see instructions below)
+- `themeTemplates` : Collection of different `Templates` for each type of substratum resource
+
+`Template` Field Explanations:
+
+- `id` : A **unique** identifier for this template
+- `title`: Title for this set of colors which is shown inside OTGSubs
+- `description` : Description for this set of colors which is shown inside OTGSubs
+- `templateFile` : The file which will be used for template patching
+- `templateType` : The type of resources (Same as in the official substratum app)
 - `themes` : XML Template Keys to default Value Mappings (Color values are used as fallback in case the user doesn't override them)
 
 ### Step 3: Create a Template XML
