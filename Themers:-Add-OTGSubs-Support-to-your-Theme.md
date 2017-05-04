@@ -144,6 +144,8 @@ Place all color resources that can be overridden by the user into this XML file,
 
 **Example:**
 
+Example for a `type1a` XML File:
+
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
@@ -151,6 +153,20 @@ Place all color resources that can be overridden by the user into this XML file,
     <color name="material_deep_teal_500">{primaryColorDark}</color>
     <color name="accent_material_dark">{primaryColorDark}</color>
     <color name="accent_material_light">{primaryColorDark}</color>
+</resources>
+```
+
+Example for a `type1b` XML File:
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background_dark">{backgroundColorDark}</color>
+    <color name="background_material_dark">{backgroundColorDark}</color>
+    <color name="background_floating_material_dark">{backgroundColor}</color>
+    <color name="primary_material_dark">{backgroundColor}</color>
+    <color name="primary_dark_material_dark">{backgroundColorDark}</color>
+    <color name="button_material_dark">{buttonColor}</color>
 </resources>
 ```
 
