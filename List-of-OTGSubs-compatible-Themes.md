@@ -4,4 +4,4 @@ _In case you know a Theme which has OTGSubs Support but is not listed here, feel
 
 * DeepDarkness by moelle (private beta testing)
 * [Gravija](https://play.google.com/store/apps/details?id=com.pierx.gravija) by pierx
-* [Custom Domination Build](https://github.com/PDDStudio/OTGSubs-Sample) by @daveyannihilation with OTGSubs Support added by @PDDStudio
+* [Custom Build: **Domination**](https://github.com/PDDStudio/OTGSubs-Sample) by [@daveyannihilation](https://github.com/daveyannihilation)
